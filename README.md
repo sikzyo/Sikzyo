@@ -4,7 +4,7 @@
     <br>
     <pre align="left">
     🎓 Interactive Designer @Utadeo
-    💻 TS ✦ Go ✦ Flutter ✦ Docker
+    💻 TS ✦ Go ✦ Flutter ✦ Podman
     🏢 @Freelance
     🎮 Music ✦ Videogames ✦ Anime </pre>
     <br>
